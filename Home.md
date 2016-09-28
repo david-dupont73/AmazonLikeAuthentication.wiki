@@ -36,7 +36,7 @@ Cette fonction n'est pas sécurisée, elle a été developpée uniquement pour l
 Son URL:
 `http://localhost:<port>/api/signature/david.dupont@gmail.com`
 
-Cette méthode d'API restitue deux type de clé:
+Cette méthode d'API restitue deux types de clés:
 
 1. Donne une signature sans encodage HTTP: 
     `AWS AKIAIOSFODNN7EXAMPLE:OB1j8iM3JMfNSEODyLQ+agJtYeE=` 
